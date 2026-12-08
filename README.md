@@ -13,8 +13,11 @@ Scrambles your data between devices and internet provider to maintain your priva
 Prerequisites: 
 
 1: Good internet connection
+
 2: Your choice of VNP provider: ProntoVPN, NordVPN, ExpressVPN (User choice and based off on trust of provider and budget choice)
+
 3: The device you are wanting to install the VPN on
+
 
 Installation: 
 
