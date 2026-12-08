@@ -4,7 +4,7 @@ What is it?
 
 VPN is a tool we can use to route all our internet traffic through a encrypted tunnel using a remote server (possibly through other countries) hidding your IP address. 
 
-Benifets:  
+Benefits:  
 
 <img width="2608" height="1730" alt="image" src="https://github.com/user-attachments/assets/35ef3e64-4529-48c4-baab-afdc7c03a0b5" />
 
