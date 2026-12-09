@@ -4,13 +4,13 @@ What is it?
 
 VPN is a tool we can use to route all our internet traffic through a encrypted tunnel using a remote server (possibly through other countries) hidding your IP address. 
 
-Benefits:  
+*Benefits:  
 
 <img width="2608" height="1730" alt="image" src="https://github.com/user-attachments/assets/35ef3e64-4529-48c4-baab-afdc7c03a0b5" />
 
 Scrambles your data between devices and internet provider to maintain your privacy, access other goods that other countries allow, and add a layer of protection to the user. 
 
-Prerequisites: 
+*Prerequisites: 
 
 1: Good internet connection
 
@@ -19,7 +19,7 @@ Prerequisites:
 3: The device you are wanting to install the VPN on
 
 
-Installation: 
+*Installation: 
 
 Once a VPN provider is picked, sign up, create your account and download the file to your device. 
 <img width="895" height="388" alt="image" src="https://github.com/user-attachments/assets/cc860acd-d5e0-4319-a1b4-1128339dc364" />
