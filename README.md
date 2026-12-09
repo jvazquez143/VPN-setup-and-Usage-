@@ -10,9 +10,15 @@ VPN is a tool we can use to route all our internet traffic through a encrypted t
 
 Scrambles your data between devices and internet provider to maintain your privacy, access other goods that other countries allow, and add a layer of protection to the user. 
 
-*Environments:
+Environments and Technologies Used:
+* Microsoft Azure (Virtual Machines)
+* Remote Desktop
+* Internet Information Service (IIS)
 
-Microsoft Windows 11
+Operating Systems Used:
+
+*Windows 11 (21H2)
+
 
 *Prerequisites: 
 
