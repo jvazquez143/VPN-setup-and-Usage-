@@ -10,6 +10,10 @@ VPN is a tool we can use to route all our internet traffic through a encrypted t
 
 Scrambles your data between devices and internet provider to maintain your privacy, access other goods that other countries allow, and add a layer of protection to the user. 
 
+*Environments:
+
+Microsoft Windows 11
+
 *Prerequisites: 
 
 1: Good internet connection
